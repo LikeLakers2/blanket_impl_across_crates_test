@@ -1,0 +1,13 @@
+[package]
+name = "blanket_impl_across_crates_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+blanket_impl_here = { path = "./blanket_impl_here" }
+
+[workspace]
+members = [
+	".",
+	"blanket_impl_here",
+]
